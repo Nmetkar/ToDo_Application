@@ -1,0 +1,64 @@
+/* Main navbar background */
+.stylish-navbar {
+  background: #555; /* gray bar behind colorful items */
+  padding: 0;
+}
+
+/* Logo style */
+.stylish-logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 10px 15px;
+  background: white;
+  color: black !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Reset nav-item padding */
+.stylish-navbar .nav-item {
+  text-align: center;
+  min-width: 100px;
+  padding: 8px 12px;
+}
+
+/* Different background for each menu item */
+.nav-home {
+  background-color: #ed9a14; /* orange */
+  font-weight: bolder;
+  font-size: 1rem;
+}
+.nav-about {
+  background-color: #e7f529; /* yellow */
+  font-weight: bolder;
+  font-size: 1rem;
+}
+.nav-create {
+  background-color: #96e239; /* green */
+  font-weight: bolder;
+  font-size: 1rem;
+}
+.nav-contact {
+  background-color: #9e36e3; /* purple */
+  font-weight: bolder;
+  font-size: 1rem;
+}
+
+/* Hover effect */
+.stylish-navbar .nav-item:hover {
+  filter: brightness(85%);
+}
+
+/* ✅ Responsive fixes */
+@media (max-width: 992px) {
+  /* Stack menu items full width in mobile */
+  .stylish-navbar .nav-item {
+    min-width: 100%;
+    padding: 12px;
+  }
+
+  .stylish-navbar .nav-link {
+    display: block;
+    text-align: center;
+  }
+}

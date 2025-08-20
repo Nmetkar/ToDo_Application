@@ -1,0 +1,32 @@
+import { useState } from 'react'
+import './App.css'
+import 'bootstrap/dist/css/bootstrap.min.css';
+import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import Navbar from './Components/Navbar';
+import TodoForm from './Components/TodoForm';
+import About from './Pages/About';
+import Home from './Pages/Home';
+import {TodoProvider} from './Context/TodoContext';
+import TodoList from './Components/TodoList';
+
+function App() {
+
+  return (
+    <>
+    <BrowserRouter>
+    <TodoProvider>
+      <TodoList />
+    <Navbar />
+    <Routes>
+    <Route path='/' element={<Home />}></Route>
+    <Route path='/createTask' element={<TodoForm />}></Route>
+    <Route path='/about' element={<About />}></Route>
+    </Routes>
+    </TodoProvider>
+    </BrowserRouter>
+    </>
+  )
+}
+
+
+export default App
