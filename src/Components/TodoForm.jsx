@@ -16,8 +16,8 @@ const TodoForm = () => {
       description: description,
     };
     dispatch({ type:'ADD_TODO', payload:payload });
-    //     setName("");
-    // setDescription("");
+     setName("");
+     setDescription("");
     }catch(error){
       console.log(error)
     }
@@ -70,7 +70,7 @@ const TodoForm = () => {
         </button>
       </form>
     </div>
-
+  
   )
 }
 

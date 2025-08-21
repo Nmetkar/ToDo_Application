@@ -7,7 +7,6 @@ import TodoForm from './Components/TodoForm';
 import About from './Pages/About';
 import Home from './Pages/Home';
 import {TodoProvider} from './Context/TodoContext';
-import TodoList from './Components/TodoList';
 
 function App() {
 
@@ -15,7 +14,6 @@ function App() {
     <>
     <BrowserRouter>
     <TodoProvider>
-      <TodoList />
     <Navbar />
     <Routes>
     <Route path='/' element={<Home />}></Route>
