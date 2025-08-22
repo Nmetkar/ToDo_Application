@@ -8,6 +8,7 @@ import About from './Pages/About';
 import Home from './Pages/Home';
 import {TodoProvider} from './Context/TodoContext';
 import Contact from './Pages/Contact';
+import Footer from './Components/Footer';
 
 function App() {
 
@@ -23,6 +24,7 @@ function App() {
     <Route path='/contact' element={<Contact />}></Route>
     </Routes>
     </TodoProvider>
+    <Footer />
     </BrowserRouter>
     </>
   )
