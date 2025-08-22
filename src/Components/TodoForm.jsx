@@ -1,11 +1,13 @@
 import React, { useContext, useReducer, useState } from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import {TodoContext} from '../Context/TodoContext';
+import { useNavigate } from 'react-router-dom';
 
 const TodoForm = () => {
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
   const {dispatch} = useContext(TodoContext)
+  const navigate = useNavigate()
 
   function handleSubmit(event) {
     event.preventDefault();
@@ -18,6 +20,7 @@ const TodoForm = () => {
     dispatch({ type:'ADD_TODO', payload:payload });
      setName("");
      setDescription("");
+     navigate('/');
     }catch(error){
       console.log(error)
     }
@@ -70,7 +73,7 @@ const TodoForm = () => {
         </button>
       </form>
     </div>
-  
+    
   )
 }
 

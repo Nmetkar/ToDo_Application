@@ -31,7 +31,7 @@ const ToDoList = () => {
 
   return (
     <div className="container my-4">
-      <h2 className="mb-4 text-center text-white fw-bold bg-dark">All Tasks</h2>
+      <h2 className="mb-4 text-center text-white fw-bold" style={{background:"#ed9a14"}}>All Tasks</h2>
 
       {/* Search + Filter Dropdown */}
       <div className="d-flex justify-content-between">
@@ -47,7 +47,7 @@ const ToDoList = () => {
 
         <div className="dropdown">
           <button
-            className="btn btn-secondary dropdown-toggle"
+            className="btn btn-dark dropdown-toggle"
             type="button"
             id="dropdownMenuButton1"
             data-bs-toggle="dropdown"
